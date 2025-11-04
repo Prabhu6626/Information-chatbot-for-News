@@ -138,7 +138,5 @@ MIT License - feel free to use this project for learning and development.
 
 ## Acknowledgments
 
-- Built with [v0.dev](https://v0.dev)
 - Powered by [NewsAPI.org](https://newsapi.org)
 - UI components from [shadcn/ui](https://ui.shadcn.com)
-- AI capabilities from [Vercel AI SDK](https://sdk.vercel.ai)
